@@ -1,4 +1,4 @@
-基于插件化（OSGi）的企业级快速开发平台（https://github.com/wmzsoft/JXADF），功能特点：
+基于插件化（OSGi）的企业级快速开发平台（ https://github.com/wmzsoft/JXADF ），功能特点：
 
 1、基于OSGi、J2EE
 
